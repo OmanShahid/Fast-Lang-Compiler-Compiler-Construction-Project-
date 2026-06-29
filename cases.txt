@@ -1,0 +1,17 @@
+int main() { 
+
+char x;
+int y;
+char z;
+
+ y := 0;
+if(y > 0)
+{
+  print("oman");
+}
+else
+{
+  print("Aown");
+}
+
+} 

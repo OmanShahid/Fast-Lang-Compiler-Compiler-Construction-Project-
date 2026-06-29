@@ -1,0 +1,44 @@
+void main() {
+   int x;
+   int y;
+   int i;
+bool flag;   // store values true or false
+char c;
+string name;
+
+
+
+x := 10;
+y := 5;
+flag := true;
+c := 'a';
+name := "John";
+print("oman");
+scan(x);
+x:= x + y ;
+
+if(x > 10)
+ {
+  print("CC Project Done");
+ }
+else if (x < 15)
+{
+  print("CC Project");
+}
+else
+{
+  print("Error");
+}
+
+i := 0;
+if(i<10)
+{
+ 
+while(i<10)
+{
+ i := i+1;
+}
+
+}
+
+}
